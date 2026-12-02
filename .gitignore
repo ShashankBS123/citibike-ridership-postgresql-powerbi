@@ -1,0 +1,11 @@
+# Keep raw source exports out of Git; obtain them from Citi Bike System Data.
+data/raw/*
+!data/raw/README.md
+
+# Power BI binary is shared as a GitHub Release asset, not a regular Git object.
+*.pbix
+
+# Temporary files
+~$*
+*.tmp
+*.log
